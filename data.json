@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:26:23Z",
+  "generated_at": "2026-12-10T12:03:26Z",
   "reference_date": "2026-12-08",
   "periods": [
     "7d",
@@ -2594,20 +2594,20 @@
         "7d": {
           "views_total": 0,
           "views_unique": 0,
-          "clones_total": 95,
-          "clones_unique": 36
+          "clones_total": 216,
+          "clones_unique": 43
         },
         "30d": {
           "views_total": 2,
           "views_unique": 2,
-          "clones_total": 1928,
-          "clones_unique": 454
+          "clones_total": 2049,
+          "clones_unique": 461
         },
         "all": {
           "views_total": 15,
           "views_unique": 13,
-          "clones_total": 5747,
-          "clones_unique": 1657
+          "clones_total": 5868,
+          "clones_unique": 1664
         }
       },
       "series": [
@@ -3681,6 +3681,13 @@
           "views_unique": 0,
           "clones_total": 24,
           "clones_unique": 4
+        },
+        {
+          "date": "2026-12-08",
+          "views_total": 0,
+          "views_unique": 0,
+          "clones_total": 121,
+          "clones_unique": 7
         }
       ]
     },
@@ -9333,20 +9340,20 @@
     "7d": {
       "views_total": 93,
       "views_unique": 26,
-      "clones_total": 440,
-      "clones_unique": 176
+      "clones_total": 561,
+      "clones_unique": 183
     },
     "30d": {
       "views_total": 247,
       "views_unique": 107,
-      "clones_total": 3673,
-      "clones_unique": 846
+      "clones_total": 3794,
+      "clones_unique": 853
     },
     "all": {
       "views_total": 518,
       "views_unique": 283,
-      "clones_total": 8967,
-      "clones_unique": 2949
+      "clones_total": 9088,
+      "clones_unique": 2956
     }
   },
   "ranking": {
@@ -10613,8 +10620,8 @@
       "date": "2026-12-08",
       "views_total": 3,
       "views_unique": 2,
-      "clones_total": 40,
-      "clones_unique": 27
+      "clones_total": 161,
+      "clones_unique": 34
     }
   ]
 }
