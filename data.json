@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T02:49:55Z",
-  "reference_date": "2026-12-19",
+  "generated_at": "2026-12-22T04:40:56Z",
+  "reference_date": "2026-12-20",
   "periods": [
     "7d",
     "30d",
@@ -138,8 +138,8 @@
         "7d": {
           "views_total": 1,
           "views_unique": 1,
-          "clones_total": 7,
-          "clones_unique": 6
+          "clones_total": 6,
+          "clones_unique": 5
         },
         "30d": {
           "views_total": 2,
@@ -150,8 +150,8 @@
         "all": {
           "views_total": 5,
           "views_unique": 5,
-          "clones_total": 175,
-          "clones_unique": 133
+          "clones_total": 176,
+          "clones_unique": 134
         }
       },
       "series": [
@@ -1305,6 +1305,13 @@
         },
         {
           "date": "2026-12-19",
+          "views_total": 0,
+          "views_unique": 0,
+          "clones_total": 1,
+          "clones_unique": 1
+        },
+        {
+          "date": "2026-12-20",
           "views_total": 0,
           "views_unique": 0,
           "clones_total": 1,
@@ -2614,6 +2621,13 @@
           "views_unique": 0,
           "clones_total": 0,
           "clones_unique": 0
+        },
+        {
+          "date": "2026-12-20",
+          "views_total": 0,
+          "views_unique": 0,
+          "clones_total": 0,
+          "clones_unique": 0
         }
       ]
     },
@@ -2748,20 +2762,20 @@
         "7d": {
           "views_total": 0,
           "views_unique": 0,
-          "clones_total": 406,
-          "clones_unique": 91
+          "clones_total": 308,
+          "clones_unique": 72
         },
         "30d": {
           "views_total": 7,
           "views_unique": 1,
-          "clones_total": 1885,
-          "clones_unique": 472
+          "clones_total": 1804,
+          "clones_unique": 446
         },
         "all": {
           "views_total": 22,
           "views_unique": 14,
-          "clones_total": 7045,
-          "clones_unique": 1876
+          "clones_total": 7107,
+          "clones_unique": 1881
         }
       },
       "series": [
@@ -3919,6 +3933,13 @@
           "views_unique": 0,
           "clones_total": 6,
           "clones_unique": 3
+        },
+        {
+          "date": "2026-12-20",
+          "views_total": 0,
+          "views_unique": 0,
+          "clones_total": 62,
+          "clones_unique": 5
         }
       ]
     },
@@ -3927,20 +3948,20 @@
       "stars": 0,
       "totals": {
         "7d": {
-          "views_total": 3,
-          "views_unique": 2,
+          "views_total": 4,
+          "views_unique": 3,
           "clones_total": 9,
           "clones_unique": 6
         },
         "30d": {
-          "views_total": 119,
-          "views_unique": 35,
-          "clones_total": 419,
-          "clones_unique": 165
+          "views_total": 120,
+          "views_unique": 36,
+          "clones_total": 418,
+          "clones_unique": 164
         },
         "all": {
-          "views_total": 128,
-          "views_unique": 43,
+          "views_total": 129,
+          "views_unique": 44,
           "clones_total": 576,
           "clones_unique": 279
         }
@@ -5100,6 +5121,13 @@
           "views_unique": 0,
           "clones_total": 0,
           "clones_unique": 0
+        },
+        {
+          "date": "2026-12-20",
+          "views_total": 1,
+          "views_unique": 1,
+          "clones_total": 0,
+          "clones_unique": 0
         }
       ]
     },
@@ -5234,20 +5262,20 @@
         "7d": {
           "views_total": 0,
           "views_unique": 0,
-          "clones_total": 47,
-          "clones_unique": 34
+          "clones_total": 46,
+          "clones_unique": 35
         },
         "30d": {
-          "views_total": 44,
-          "views_unique": 10,
+          "views_total": 43,
+          "views_unique": 9,
           "clones_total": 1235,
-          "clones_unique": 151
+          "clones_unique": 153
         },
         "all": {
           "views_total": 114,
           "views_unique": 38,
-          "clones_total": 1887,
-          "clones_unique": 442
+          "clones_total": 1892,
+          "clones_unique": 447
         }
       },
       "series": [
@@ -6405,6 +6433,13 @@
           "views_unique": 0,
           "clones_total": 23,
           "clones_unique": 16
+        },
+        {
+          "date": "2026-12-20",
+          "views_total": 0,
+          "views_unique": 0,
+          "clones_total": 5,
+          "clones_unique": 5
         }
       ]
     },
@@ -6413,10 +6448,10 @@
       "stars": 0,
       "totals": {
         "7d": {
-          "views_total": 1,
-          "views_unique": 1,
-          "clones_total": 4,
-          "clones_unique": 4
+          "views_total": 0,
+          "views_unique": 0,
+          "clones_total": 3,
+          "clones_unique": 3
         },
         "30d": {
           "views_total": 7,
@@ -7586,6 +7621,13 @@
           "views_unique": 0,
           "clones_total": 0,
           "clones_unique": 0
+        },
+        {
+          "date": "2026-12-20",
+          "views_total": 0,
+          "views_unique": 0,
+          "clones_total": 0,
+          "clones_unique": 0
         }
       ]
     },
@@ -7594,22 +7636,22 @@
       "stars": 0,
       "totals": {
         "7d": {
-          "views_total": 2,
-          "views_unique": 2,
-          "clones_total": 14,
-          "clones_unique": 13
+          "views_total": 3,
+          "views_unique": 3,
+          "clones_total": 13,
+          "clones_unique": 12
         },
         "30d": {
-          "views_total": 14,
-          "views_unique": 12,
-          "clones_total": 62,
+          "views_total": 10,
+          "views_unique": 9,
+          "clones_total": 59,
           "clones_unique": 46
         },
         "all": {
-          "views_total": 90,
-          "views_unique": 63,
-          "clones_total": 260,
-          "clones_unique": 184
+          "views_total": 91,
+          "views_unique": 64,
+          "clones_total": 262,
+          "clones_unique": 186
         }
       },
       "series": [
@@ -8767,6 +8809,13 @@
           "views_unique": 0,
           "clones_total": 0,
           "clones_unique": 0
+        },
+        {
+          "date": "2026-12-20",
+          "views_total": 1,
+          "views_unique": 1,
+          "clones_total": 2,
+          "clones_unique": 2
         }
       ]
     },
@@ -8775,20 +8824,20 @@
       "stars": 0,
       "totals": {
         "7d": {
-          "views_total": 2,
-          "views_unique": 2,
-          "clones_total": 3,
-          "clones_unique": 3
+          "views_total": 6,
+          "views_unique": 3,
+          "clones_total": 2,
+          "clones_unique": 2
         },
         "30d": {
-          "views_total": 55,
-          "views_unique": 39,
+          "views_total": 59,
+          "views_unique": 40,
           "clones_total": 24,
           "clones_unique": 21
         },
         "all": {
-          "views_total": 175,
-          "views_unique": 122,
+          "views_total": 179,
+          "views_unique": 123,
           "clones_total": 252,
           "clones_unique": 168
         }
@@ -9948,54 +9997,56 @@
           "views_unique": 1,
           "clones_total": 0,
           "clones_unique": 0
+        },
+        {
+          "date": "2026-12-20",
+          "views_total": 4,
+          "views_unique": 1,
+          "clones_total": 0,
+          "clones_unique": 0
         }
       ]
     }
   ],
   "totals": {
     "7d": {
-      "views_total": 9,
-      "views_unique": 8,
-      "clones_total": 492,
-      "clones_unique": 159
+      "views_total": 14,
+      "views_unique": 10,
+      "clones_total": 389,
+      "clones_unique": 137
     },
     "30d": {
       "views_total": 249,
-      "views_unique": 106,
-      "clones_total": 3714,
-      "clones_unique": 921
+      "views_unique": 104,
+      "clones_total": 3629,
+      "clones_unique": 896
     },
     "all": {
-      "views_total": 562,
-      "views_unique": 303,
-      "clones_total": 10415,
-      "clones_unique": 3275
+      "views_total": 568,
+      "views_unique": 306,
+      "clones_total": 10485,
+      "clones_unique": 3288
     }
   },
   "ranking": {
     "7d": [
       {
+        "name": "tommie-jp/tommie-jp",
+        "views_unique": 3,
+        "views_total": 6
+      },
+      {
         "name": "tommie-jp/reversi-uart-protocol",
-        "views_unique": 2,
-        "views_total": 3
+        "views_unique": 3,
+        "views_total": 4
       },
       {
         "name": "tommie-jp/tommie-chat",
-        "views_unique": 2,
-        "views_total": 2
-      },
-      {
-        "name": "tommie-jp/tommie-jp",
-        "views_unique": 2,
-        "views_total": 2
+        "views_unique": 3,
+        "views_total": 3
       },
       {
         "name": "tommie-jp/Soft-FPGA-Reversi",
-        "views_unique": 1,
-        "views_total": 1
-      },
-      {
-        "name": "tommie-jp/tek4010-demos",
         "views_unique": 1,
         "views_total": 1
       },
@@ -10033,28 +10084,33 @@
         "name": "tommie-jp/soft-fpga",
         "views_unique": 0,
         "views_total": 0
+      },
+      {
+        "name": "tommie-jp/tek4010-demos",
+        "views_unique": 0,
+        "views_total": 0
       }
     ],
     "30d": [
       {
         "name": "tommie-jp/tommie-jp",
-        "views_unique": 39,
-        "views_total": 55
+        "views_unique": 40,
+        "views_total": 59
       },
       {
         "name": "tommie-jp/reversi-uart-protocol",
-        "views_unique": 35,
-        "views_total": 119
-      },
-      {
-        "name": "tommie-jp/tommie-chat",
-        "views_unique": 12,
-        "views_total": 14
+        "views_unique": 36,
+        "views_total": 120
       },
       {
         "name": "tommie-jp/soft-fpga",
-        "views_unique": 10,
-        "views_total": 44
+        "views_unique": 9,
+        "views_total": 43
+      },
+      {
+        "name": "tommie-jp/tommie-chat",
+        "views_unique": 9,
+        "views_total": 10
       },
       {
         "name": "tommie-jp/tek4010-demos",
@@ -10100,18 +10156,18 @@
     "all": [
       {
         "name": "tommie-jp/tommie-jp",
-        "views_unique": 122,
-        "views_total": 175
+        "views_unique": 123,
+        "views_total": 179
       },
       {
         "name": "tommie-jp/tommie-chat",
-        "views_unique": 63,
-        "views_total": 90
+        "views_unique": 64,
+        "views_total": 91
       },
       {
         "name": "tommie-jp/reversi-uart-protocol",
-        "views_unique": 43,
-        "views_total": 128
+        "views_unique": 44,
+        "views_total": 129
       },
       {
         "name": "tommie-jp/soft-fpga",
@@ -11315,6 +11371,13 @@
       "views_unique": 1,
       "clones_total": 30,
       "clones_unique": 20
+    },
+    {
+      "date": "2026-12-20",
+      "views_total": 6,
+      "views_unique": 3,
+      "clones_total": 70,
+      "clones_unique": 13
     }
   ]
 }
